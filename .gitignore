@@ -1,0 +1,13 @@
+build/
+dist/
+*.pyc
+__pycache__/
+*.spec
+*.txt
+*.pkg
+*.pyz
+*.toc
+*.zip
+*.exe
+*.html
+*.log
